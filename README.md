@@ -28,9 +28,9 @@ This project adheres to [Semantic Versioning][semver].
 
 ## Usage
 
-`Logfmt` is composed to two parts: writing structured log lines in the `logfmt` style, and parsing `logfmt`-style log lines.
+`Logfmt` is composed of two parts: writing structured log lines in the `logfmt` style, and parsing `logfmt`-style log lines.
 
-While writing and parsing `logfmt` are related, we've found that it's common to only need to do one or there other in a single application.
+While writing and parsing `logfmt` are related, we've found that it's common to only need to do one or the other in a single application.
 To support that usage, `Logfmt` leverages Ruby's `autoload` to lazily load the `Logfmt::Parser` or `Logfmt::Logger` (and associated code) into memory.
 In the general case that looks something like:
 

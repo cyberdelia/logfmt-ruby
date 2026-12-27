@@ -17,7 +17,7 @@ Gem::Specification.new do |spec|
 
   spec.metadata = {
     "bug_tracker_uri" => "#{spec.homepage}/issues",
-    "changelog_uri" => "#{spec.homepage}/blog/master/CHANGELOG.md",
+    "changelog_uri" => "#{spec.homepage}/blob/master/CHANGELOG.md",
     "documentation_uri" => spec.homepage,
     "source_code_uri" => spec.homepage
   }
@@ -33,6 +33,8 @@ Gem::Specification.new do |spec|
   spec.bindir = "bin"
   spec.executables = spec.files.grep(%r{\Aexe/}) { |f| File.basename(f) }
   spec.require_paths = ["lib"]
+
+  spec.add_runtime_dependency "logger"
 
   spec.add_development_dependency "pry-byebug", "~> 3.9"
   spec.add_development_dependency "rake", "~> 13.0"
