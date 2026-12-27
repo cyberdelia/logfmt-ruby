@@ -1,6 +1,5 @@
 # frozen_string_literal: true
 
-# require File.expand_path("../lib/dumb_delegator", File.dirname(__FILE__))
 require "logfmt"
 
 RSpec.configure do |config|
